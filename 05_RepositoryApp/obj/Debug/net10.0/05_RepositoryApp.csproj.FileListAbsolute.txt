@@ -1,0 +1,16 @@
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\bin\Debug\net10.0\05_RepositoryApp.exe
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\bin\Debug\net10.0\05_RepositoryApp.deps.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\bin\Debug\net10.0\05_RepositoryApp.runtimeconfig.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\bin\Debug\net10.0\05_RepositoryApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\bin\Debug\net10.0\05_RepositoryApp.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.AssemblyInfoInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.AssemblyInfo.cs
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.csproj.CoreCompileInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.sourcelink.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\refint\05_RepositoryApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_RepositoryApp.genruntimeconfig.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\ref\05_RepositoryApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\05_RepositoryApp\obj\Debug\net10.0\05_Repos.F3DB20F0.Up2Date

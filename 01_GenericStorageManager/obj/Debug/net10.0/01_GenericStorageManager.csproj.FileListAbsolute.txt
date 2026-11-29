@@ -1,0 +1,16 @@
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\bin\Debug\net10.0\01_GenericStorageManager.exe
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\bin\Debug\net10.0\01_GenericStorageManager.deps.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\bin\Debug\net10.0\01_GenericStorageManager.runtimeconfig.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\bin\Debug\net10.0\01_GenericStorageManager.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\bin\Debug\net10.0\01_GenericStorageManager.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.AssemblyInfoInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.AssemblyInfo.cs
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.csproj.CoreCompileInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.sourcelink.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\refint\01_GenericStorageManager.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_GenericStorageManager.genruntimeconfig.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\ref\01_GenericStorageManager.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\01_GenericStorageManager\obj\Debug\net10.0\01_Gener.EA1D462F.Up2Date

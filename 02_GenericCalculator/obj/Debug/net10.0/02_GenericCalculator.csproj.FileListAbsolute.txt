@@ -1,0 +1,16 @@
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\bin\Debug\net10.0\02_GenericCalculator.exe
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\bin\Debug\net10.0\02_GenericCalculator.deps.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\bin\Debug\net10.0\02_GenericCalculator.runtimeconfig.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\bin\Debug\net10.0\02_GenericCalculator.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\bin\Debug\net10.0\02_GenericCalculator.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.AssemblyInfoInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.AssemblyInfo.cs
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.csproj.CoreCompileInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.sourcelink.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\refint\02_GenericCalculator.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_GenericCalculator.genruntimeconfig.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\ref\02_GenericCalculator.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\02_GenericCalculator\obj\Debug\net10.0\02_Gener.89F5DC5F.Up2Date

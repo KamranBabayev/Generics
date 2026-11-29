@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="01_GenericStorageManager/01_GenericStorageManager.csproj" />
+  <Project Path="02_GenericCalculator/02_GenericCalculator.csproj" />
+  <Project Path="03_DataComparerApp/03_DataComparerApp.csproj" Id="2836f549-8fea-4704-8628-8e90d8bcb8db" />
+  <Project Path="04_GenericPrinterApp/04_GenericPrinterApp.csproj" Id="31917567-8261-4c84-baaa-d6ce7c8b6a92" />
+  <Project Path="05_RepositoryApp/05_RepositoryApp.csproj" Id="f5fc0421-2cac-4409-be42-01bcb10751da" />
+</Solution>

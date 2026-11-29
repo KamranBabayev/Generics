@@ -1,0 +1,16 @@
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\bin\Debug\net10.0\03_DataComparerApp.exe
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\bin\Debug\net10.0\03_DataComparerApp.deps.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\bin\Debug\net10.0\03_DataComparerApp.runtimeconfig.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\bin\Debug\net10.0\03_DataComparerApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\bin\Debug\net10.0\03_DataComparerApp.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.AssemblyInfoInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.AssemblyInfo.cs
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.csproj.CoreCompileInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.sourcelink.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\refint\03_DataComparerApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataComparerApp.genruntimeconfig.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\ref\03_DataComparerApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\03_DataComparerApp\obj\Debug\net10.0\03_DataC.CEB5D2BA.Up2Date

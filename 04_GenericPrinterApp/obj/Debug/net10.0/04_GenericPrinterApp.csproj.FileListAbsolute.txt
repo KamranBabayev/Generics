@@ -1,0 +1,16 @@
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\bin\Debug\net10.0\04_GenericPrinterApp.exe
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\bin\Debug\net10.0\04_GenericPrinterApp.deps.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\bin\Debug\net10.0\04_GenericPrinterApp.runtimeconfig.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\bin\Debug\net10.0\04_GenericPrinterApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\bin\Debug\net10.0\04_GenericPrinterApp.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.AssemblyInfoInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.AssemblyInfo.cs
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.csproj.CoreCompileInputs.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.sourcelink.json
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\refint\04_GenericPrinterApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.pdb
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_GenericPrinterApp.genruntimeconfig.cache
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\ref\04_GenericPrinterApp.dll
+C:\Users\kamran\OneDrive\İş masası\myApp\Generics\04_GenericPrinterApp\obj\Debug\net10.0\04_Gener.627A5AF0.Up2Date
